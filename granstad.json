@@ -4,7 +4,7 @@
     "Vers_o": "Plus",
     "Tipo": "SUV Compacto",
     "Ano__Modelo": "26/27",
-    "Condi__es": "A partir de R$ 239.950,00* na troca do seu usado ou taxa zero*",
+    "Condi__es": "com parcelas de 1.880,19* - Condições especiais sob consulta.",
     "Validade_da_Oferta": "30/11/2026",
     "Link_do_Site": "https://www.granstadvolvo.com.br/ofertas",
     "Link_do_Youtube": ""
@@ -14,7 +14,7 @@
     "Vers_o": "Ultra Twin Motor",
     "Tipo": "SUV Compacto",
     "Ano__Modelo": "26/26",
-    "Condi__es": "A partir de R$ 289.950,00* - Condição especiais para pagamento à vista",
+    "Condi__es": "A partir de R$ 319.950,00* - Condições especiais sob consulta.",
     "Validade_da_Oferta": "30/11/2026",
     "Link_do_Site": "https://www.granstadvolvo.com.br/ofertas",
     "Link_do_Youtube": ""
@@ -34,7 +34,7 @@
     "Vers_o": "Plus",
     "Tipo": "SUV Médio Porte",
     "Ano__Modelo": "26/27",
-    "Condi__es": "A partir de R$ 289.950,00* - Condições especiais de outubro",
+    "Condi__es": "A partir de R$ 289.950,00*  - Condições especiais sob consulta.",
     "Validade_da_Oferta": "30/11/2026",
     "Link_do_Site": "https://www.granstadvolvo.com.br/ofertas",
     "Link_do_Youtube": ""
@@ -44,7 +44,7 @@
     "Vers_o": "Ultra",
     "Tipo": "SUV Médio Porte",
     "Ano__Modelo": "26/27",
-    "Condi__es": "A partir de R$ 400.950,00* - Condições especiais sob consulta.",
+    "Condi__es": "A partir de R$ 400.950,00*  - Condições especiais sob consulta.",
     "Validade_da_Oferta": "30/11/2026",
     "Link_do_Site": "https://www.granstadvolvo.com.br/ofertas",
     "Link_do_Youtube": ""
@@ -64,7 +64,7 @@
     "Vers_o": "Plus",
     "Tipo": "Crossover Compacto",
     "Ano__Modelo": "26/27",
-    "Condi__es": "A partir de R$ 305.950,00* na troca do seu usado ou taxa zero*",
+    "Condi__es": "A partir de R$ 350.950,00*  - Condições especiais sob consulta.",
     "Validade_da_Oferta": "30/11/2026",
     "Link_do_Site": "https://www.granstadvolvo.com.br/ofertas",
     "Link_do_Youtube": ""
@@ -80,11 +80,21 @@
     "Link_do_Youtube": ""
   },
   {
+    "Modelos": "EC40",
+    "Vers_o": "Black Edition",
+    "Tipo": "Crossover Compacto",
+    "Ano__Modelo": "26/27",
+    "Condi__es": "A partir de R$ 410.950,00*  - Condições especiais sob consulta.",
+    "Validade_da_Oferta": "",
+    "Link_do_Site": "",
+    "Link_do_Youtube": ""
+  },
+  {
     "Modelos": "XC60",
     "Vers_o": "Plus",
     "Tipo": "SUV Médio Porte",
     "Ano__Modelo": "26/26",
-    "Condi__es": "A partir de R$ 469.950,00* na troca do seu usado ou taxa zero*",
+    "Condi__es": "A partir de R$ 399.950,00* - Condições especiais sob consulta.",
     "Validade_da_Oferta": "30/11/2026",
     "Link_do_Site": "https://www.granstadvolvo.com.br/ofertas",
     "Link_do_Youtube": "youtube.com/watch?v=1ZseJC-1anI&feature=youtu.be"
@@ -94,7 +104,7 @@
     "Vers_o": "Ultra",
     "Tipo": "SUV Médio Porte",
     "Ano__Modelo": "26/26",
-    "Condi__es": "A partir de R$ 429.950,00*  - Condições especiais de outubro",
+    "Condi__es": "A partir de R$ 429.950,00* - Condições especiais sob consulta.",
     "Validade_da_Oferta": "30/11/2026",
     "Link_do_Site": "https://www.granstadvolvo.com.br/ofertas",
     "Link_do_Youtube": "youtube.com/watch?v=1ZseJC-1anI&feature=youtu.be"
@@ -124,7 +134,7 @@
     "Vers_o": "Ultra",
     "Tipo": "SUV Grande Porte",
     "Ano__Modelo": "26/26",
-    "Condi__es": "A partir de R$ 749.950,00* - Condições especiais sob consulta.",
+    "Condi__es": "A partir de R$ 749.950,00*  - Condições especiais sob consulta.",
     "Validade_da_Oferta": "30/11/2026",
     "Link_do_Site": "https://www.granstadvolvo.com.br/ofertas",
     "Link_do_Youtube": ""
@@ -134,9 +144,19 @@
     "Vers_o": "Ultra Dark",
     "Tipo": "SUV Grande Porte",
     "Ano__Modelo": "25/26",
-    "Condi__es": "A partir de R$ 599.950,00 *- Condições especiais de outubro",
+    "Condi__es": "A partir de R$ 599.950,00 * - Condições especiais sob consulta.",
     "Validade_da_Oferta": "30/11/2026",
     "Link_do_Site": "https://www.granstadvolvo.com.br/ofertas",
+    "Link_do_Youtube": ""
+  },
+  {
+    "Modelos": "ES90",
+    "Vers_o": "Ultra",
+    "Tipo": "Sedan",
+    "Ano__Modelo": "26/27",
+    "Condi__es": "A partir de R$ 659.950,00 * - Condições especiais sob consulta.",
+    "Validade_da_Oferta": "",
+    "Link_do_Site": "",
     "Link_do_Youtube": ""
   }
 ]
